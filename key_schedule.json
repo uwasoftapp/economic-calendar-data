@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-13T01:20:02Z",
+  "updatedAt": "2026-12-23T03:41:54Z",
   "note": "한국·미국 핵심 경제 일정, 미국 빅테크 실적, 한국·미국 증시 휴장일, 한국 공휴일. 실적은 회사 IR에 공지된 확정 일정만 넣습니다. 날짜를 바꿀 때는 출처에서 확인 후 updatedAt을 현재 시각(UTC)으로 바꾸세요.",
   "events": [
     {
@@ -2617,29 +2617,29 @@
     {
       "countryCode": "KR",
       "name": "한국",
-      "value": "3.00%",
-      "decidedOn": "2026-10-22",
-      "sourceName": "한국은행 통화정책방향 (2026.10.22 금통위 · 한국은행 원문, KDI 경제정보센터 게재)",
-      "sourceUrl": "https://eiec.kdi.re.kr/policy/materialView.do?num=288401",
-      "checkedAt": "2026-11-08"
+      "value": "3.25%",
+      "decidedOn": "2026-11-26",
+      "sourceName": "한국은행 통화정책방향 (2026.11.26 금통위 · 한국은행 보도자료)",
+      "sourceUrl": "https://www.bok.or.kr/portal/bbs/P0000559/view.do?depth=200690&menuNo=200690&nttId=11067084&programType=newsData&relate=Y",
+      "checkedAt": "2026-12-23"
     },
     {
       "countryCode": "US",
       "name": "미국",
-      "value": "3.75~4.00%",
-      "decidedOn": "2026-10-28",
-      "sourceName": "미국 연방준비제도 FOMC 성명 (2026.10.28)",
-      "sourceUrl": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
-      "checkedAt": "2026-11-08"
+      "value": "4.00~4.25%",
+      "decidedOn": "2026-12-09",
+      "sourceName": "미국 연방준비제도 FOMC 성명 (2026.12.09)",
+      "sourceUrl": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+      "checkedAt": "2026-12-23"
     },
     {
       "countryCode": "JP",
       "name": "일본",
-      "value": "1.25%",
-      "decidedOn": "2026-10-30",
-      "sourceName": "일본은행 금융정책 성명 (2026.10.30)",
-      "sourceUrl": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261030a.pdf",
-      "checkedAt": "2026-11-08"
+      "value": "1.50%",
+      "decidedOn": "2026-12-18",
+      "sourceName": "일본은행 금융정책 성명 (2026.12.18 결정, 12.21 적용)",
+      "sourceUrl": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf",
+      "checkedAt": "2026-12-23"
     }
   ],
   "marketSentiment": {
